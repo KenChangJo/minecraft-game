@@ -12,7 +12,7 @@ A Minecraft-inspired sandbox game written in **Python** using the **[Panda3D](ht
 ---
 
 ## 📸 Screenshots
-<img src="image_2026-12-07-220726910.png" alt="Basic minecraft game" width="400" />
+![Screenshot Minecraft](minecraft_picture.png)
 
 ---
 
