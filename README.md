@@ -1,4 +1,4 @@
-# ⛏️ PyCraft — A Minecraft-Style Voxel Game in Python
+<img width="951" height="758" alt="image" src="https://github.com/user-attachments/assets/e7619ad8-0806-4bb5-9b7a-c58c5b36f207" /># ⛏️ PyCraft — A Minecraft-Style Voxel Game in Python
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)
 ![Panda3D](https://img.shields.io/badge/Engine-Panda3D-orange)
@@ -12,11 +12,7 @@ A Minecraft-inspired sandbox game written in **Python** using the **[Panda3D](ht
 ---
 
 ## 📸 Screenshots
-
-<!-- Add your screenshots to a /screenshots folder and update the paths below -->
-| Gameplay | Building |
-|----------|----------|
-| ![Gameplay](screenshots/gameplay.png) | ![Building](screenshots/building.png) |
+<img src="image_2026-12-07-220726910.png" alt="Basic minecraft game" width="400" />
 
 ---
 
